@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" role="img" aria-label="Animated Footer Wave">
+  <defs>
+    <linearGradient id="fw-g1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#247bff" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ff354f" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="fw-g2" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#247bff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ff354f" stop-opacity="0.5"/>
+    </linearGradient>
+    <style>
+      
+.display { font-family: 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+@media (prefers-reduced-motion: reduce) {
+  .anim { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+
+      .fw-wave-1 { animation: fwShift 9s linear infinite; }
+      .fw-wave-2 { animation: fwShiftRev 13s linear infinite; }
+      @keyframes fwShift { from { transform: translateX(0); } to { transform: translateX(-200px); } }
+      @keyframes fwShiftRev { from { transform: translateX(-200px); } to { transform: translateX(0); } }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="116" rx="20" fill="#070b16"/>
+  <path class="anim fw-wave-2" d="M0,62 C180,26 360,96 540,62 C720,28 900,96 1080,62 C1260,28 1440,96 1620,62 L1620,120 L0,120 Z" fill="url(#fw-g2)"/>
+  <path class="anim fw-wave-1" d="M0,74 C160,104 340,34 520,74 C700,114 880,34 1060,74 C1240,114 1420,34 1600,74 L1600,120 L0,120 Z" fill="url(#fw-g1)"/>
+  <text x="600" y="54" text-anchor="middle" fill="#e2e8f0" font-size="16" font-weight="700" class="display">See you in the next commit! &#10022; — Dhairya Kumar</text>
+</svg>

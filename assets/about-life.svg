@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-label="About Dhairya Kumar and Interests Carousel">
+  <defs>
+    
+    <linearGradient id="ab-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#247bff" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ff354f" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="ab-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#247bff"/>
+      <stop offset="55%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#ff354f"/>
+    </linearGradient>
+    <radialGradient id="ab-glow-b" cx="15%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#247bff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#070b16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ab-glow-r" cx="88%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#ff354f" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#070b16" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ab-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#1e325c" opacity="0.45"/>
+    </pattern>
+    
+    <clipPath id="ab-clip">
+      <rect x="8" y="8" width="1184" height="334" rx="28"/>
+    </clipPath>
+    <style>
+      
+.display { font-family: 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+@media (prefers-reduced-motion: reduce) {
+  .anim { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+
+      .ab-bar-1 { transform-origin: 730px 294px; animation: abBar1 12s linear infinite; }
+      .ab-bar-2 { transform-origin: 866px 294px; animation: abBar2 12s linear infinite; }
+      .ab-bar-3 { transform-origin: 1002px 294px; animation: abBar3 12s linear infinite; }
+      @keyframes abBar1 { 0% { transform: scaleX(0); } 33% { transform: scaleX(1); } 34%,100% { transform: scaleX(1); opacity:0.4; } }
+      @keyframes abBar2 { 0%,33% { transform: scaleX(0); } 66% { transform: scaleX(1); } 67%,100% { transform: scaleX(1); opacity:0.4; } }
+      @keyframes abBar3 { 0%,66% { transform: scaleX(0); } 99% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+    </style>
+  </defs>
+
+  <rect x="8" y="8" width="1184" height="334" rx="28" fill="#070b16"/>
+  <g clip-path="url(#ab-clip)">
+    <rect x="8" y="8" width="1184" height="334" fill="url(#ab-dots)"/>
+    <rect x="8" y="8" width="1184" height="334" fill="url(#ab-glow-b)"/>
+    <rect x="8" y="8" width="1184" height="334" fill="url(#ab-glow-r)"/>
+  </g>
+  <rect x="8" y="8" width="1184" height="334" rx="28" fill="none" stroke="url(#ab-border)" stroke-width="2"/>
+
+  <!-- Left Panel: Capabilities -->
+  <text x="52" y="60" fill="#60a5fa" font-size="13" font-weight="700" letter-spacing="1.8" class="mono">&#10022; ABOUT &amp; CAPABILITIES</text>
+  <text x="52" y="98" fill="#f8fafc" font-size="30" font-weight="800" class="display">Turning ideas into <tspan fill="url(#ab-accent)">shipping apps.</tspan></text>
+
+  <g transform="translate(52, 128)" class="display">
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="290" height="82" rx="18" fill="#0f172a" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="20" y="34" fill="#f8fafc" font-size="17" font-weight="700">&#9835; Music &amp; Media Apps</text>
+    <text x="20" y="59" fill="#9fb2d1" font-size="13">Ad-free Android, Desktop &amp; Web</text>
+
+    <rect x="308" y="0" width="290" height="82" rx="18" fill="#0f172a" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="328" y="34" fill="#f8fafc" font-size="17" font-weight="700">&#129504; Applied AI &amp; On-Device ML</text>
+    <text x="328" y="59" fill="#9fb2d1" font-size="13">PyTorch, ONNX WASM &amp; Voice AI</text>
+
+    <!-- Row 2 -->
+    <rect x="0" y="98" width="290" height="82" rx="18" fill="#0f172a" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="20" y="132" fill="#f8fafc" font-size="17" font-weight="700">&#10022; 3D Web &amp; Glassmorphism</text>
+    <text x="20" y="157" fill="#9fb2d1" font-size="13">Smooth interactive UI &amp; PWAs</text>
+
+    <rect x="308" y="98" width="290" height="82" rx="18" fill="#0f172a" stroke="#1e293b" stroke-width="1.3"/>
+    <text x="328" y="132" fill="#f8fafc" font-size="17" font-weight="700">&#128640; Always Learning &amp; Shipping</text>
+    <text x="328" y="157" fill="#9fb2d1" font-size="13">B.Tech CSE • Greater Noida, UP</text>
+  </g>
+
+  <!-- Right Panel: 3-Slide Interests Carousel (4s each, 12s loop) -->
+  <rect x="692" y="40" width="460" height="274" rx="24" fill="#0c1428" stroke="url(#ab-border)" stroke-width="1.6"/>
+  <text x="726" y="76" fill="#ff5c72" font-size="12" font-weight="700" letter-spacing="1.8" class="mono">LIFE &amp; INTERESTS • AUTO-SLIDE</text>
+
+  <!-- Slide 1: Music & Audio Tech -->
+  <g>
+    <animate attributeName="opacity" values="1;1;0;0;0;0;1" keyTimes="0;0.30;0.34;0.66;0.67;0.96;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+    <text x="726" y="132" fill="#f8fafc" font-size="28" font-weight="800" class="display">&#127911; Audio &amp; Music Tech</text>
+    <text x="726" y="168" fill="#c7d8ff" font-size="15.5" class="display">Building Atomic Music — synced lyrics,</text>
+    <text x="726" y="192" fill="#c7d8ff" font-size="15.5" class="display">Smart Crossmix &amp; studio-grade Audio Lab</text>
+    <text x="726" y="216" fill="#9fb2d1" font-size="15" class="display">across Android, Desktop &amp; Web/iOS.</text>
+    <rect x="726" y="238" width="128" height="28" rx="14" fill="#247bff" fill-opacity="0.2" stroke="#247bff" stroke-opacity="0.5"/>
+    <text x="790" y="257" text-anchor="middle" fill="#93c5fd" font-size="12" font-weight="700" class="mono">SLIDE 01 / 03</text>
+  </g>
+
+  <!-- Slide 2: Offline AI & HealthTech -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;0.30;0.34;0.63;0.67;0.96;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+    <text x="726" y="132" fill="#f8fafc" font-size="28" font-weight="800" class="display">&#129516; AI &amp; Real-World ML</text>
+    <text x="726" y="168" fill="#c7d8ff" font-size="15.5" class="display">Training real MobileNetV3 ONNX models</text>
+    <text x="726" y="192" fill="#c7d8ff" font-size="15.5" class="display">for NetraScreen and exploring multilingual</text>
+    <text x="726" y="216" fill="#9fb2d1" font-size="15" class="display">voice workflows inside NEON AI.</text>
+    <rect x="726" y="238" width="128" height="28" rx="14" fill="#ff354f" fill-opacity="0.2" stroke="#ff354f" stroke-opacity="0.5"/>
+    <text x="790" y="257" text-anchor="middle" fill="#fda4af" font-size="12" font-weight="700" class="mono">SLIDE 02 / 03</text>
+  </g>
+
+  <!-- Slide 3: 3D UI & Creative Coding -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;0.30;0.34;0.63;0.67;0.96;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+    <text x="726" y="132" fill="#f8fafc" font-size="28" font-weight="800" class="display">&#10024; 3D UI &amp; Video Design</text>
+    <text x="726" y="168" fill="#c7d8ff" font-size="15.5" class="display">Crafting spatial 3D web experiences,</text>
+    <text x="726" y="192" fill="#c7d8ff" font-size="15.5" class="display">Liquid Glass interfaces, and creative</text>
+    <text x="726" y="216" fill="#9fb2d1" font-size="15" class="display">lyric visuals for YouTube (@vinodlutera).</text>
+    <rect x="726" y="238" width="128" height="28" rx="14" fill="#247bff" fill-opacity="0.2" stroke="#60a5fa" stroke-opacity="0.5"/>
+    <text x="790" y="257" text-anchor="middle" fill="#bfdbfe" font-size="12" font-weight="700" class="mono">SLIDE 03 / 03</text>
+  </g>
+
+  <!-- Exact 3-Segment SMIL Progress Bars (zero CSS transform-origin drift!) -->
+  <rect x="726" y="290" width="122" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="726" y="290" width="122" height="5" rx="2.5" fill="#247bff">
+    <animate attributeName="width" values="0;122;122;122" keyTimes="0;0.33;0.99;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="862" y="290" width="122" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="862" y="290" width="0" height="5" rx="2.5" fill="#ff354f">
+    <animate attributeName="width" values="0;0;122;122" keyTimes="0;0.33;0.66;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="998" y="290" width="122" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="998" y="290" width="0" height="5" rx="2.5" fill="#60a5fa">
+    <animate attributeName="width" values="0;0;122;122" keyTimes="0;0.66;0.99;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+  </rect>
+</svg>
