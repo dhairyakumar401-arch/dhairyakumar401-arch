@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dhairyakumar401-arch&bg_color=070b16&color=e2e8f0&line=ff354f&point=247bff&area=true&area_color=247bff&hide_border=true" alt="Contribution Activity Graph" width="96%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dhairyakumar401-arch&theme=tokyonight" alt="GitHub Contribution Profile Details" width="96%"/>
 </p>
 
 <p align="center">
