@@ -76,11 +76,10 @@
   </g>
   <rect x="8" y="8" width="1184" height="404" rx="28" fill="none" stroke="url(#hr-border)" stroke-width="2"/>
 
-  <!-- Top Eyebrow Pill (clean star, no blinking dot) -->
+  <!-- Top Eyebrow Pill (plain text only, no icon/symbol/dot) -->
   <g class="anim hr-fade-1">
-    <rect x="60" y="48" width="224" height="34" rx="17" fill="#0f172a" stroke="#247bff" stroke-opacity="0.55" stroke-width="1.2"/>
-    <text x="80" y="70" fill="#60a5fa" font-size="13" font-weight="700" class="mono">&#10022;</text>
-    <text x="98" y="70" fill="#c7d8ff" font-size="13" font-weight="600" letter-spacing="1.4" class="mono">HEY THERE, I&#39;M</text>
+    <rect x="60" y="48" width="186" height="34" rx="17" fill="#0f172a" stroke="#247bff" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="153" y="70" text-anchor="middle" fill="#c7d8ff" font-size="13" font-weight="600" letter-spacing="1.4" class="mono">HEY THERE, I&#39;M</text>
   </g>
 
   <!-- Oversized Rising-Mask Name Reveal -->

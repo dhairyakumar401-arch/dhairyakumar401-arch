@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg?v=2" alt="Dhairya Kumar — Hero Banner" width="100%"/>
+  <img src="./assets/hero.svg?v=3" alt="Dhairya Kumar — Hero Banner" width="100%"/>
 </p>
 
 <p align="center">
