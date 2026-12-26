@@ -55,16 +55,16 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dhairya-kumar-039808415/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+    <img src="./assets/btn-linkedin.svg?v=1" alt="LinkedIn — Connect" width="206"/>
+  </a>&nbsp;
   <a href="https://youtube.com/@vinodlutera?si=8kI2THKbatOx9dN9">
-    <img src="https://img.shields.io/badge/YouTube-Vinodlutera-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
+    <img src="./assets/btn-youtube.svg?v=1" alt="YouTube — @vinodlutera" width="206"/>
+  </a>&nbsp;
   <a href="https://dhairyakumar401-arch.github.io/CodeAlpha_Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-LUMORA_3D-247BFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
+    <img src="./assets/btn-portfolio.svg?v=1" alt="Portfolio — LUMORA 3D" width="206"/>
+  </a>&nbsp;
   <a href="mailto:dhairyakumar401@gmail.com">
-    <img src="https://img.shields.io/badge/Email-dhairyakumar401%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="./assets/btn-email.svg?v=1" alt="Email — dhairyakumar401@gmail.com" width="206"/>
   </a>
 </p>
 
